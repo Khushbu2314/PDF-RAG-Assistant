@@ -38,7 +38,7 @@ st.caption(
 
 
 # ==================================================
-# 8. PDF UPLOAD AND PROCESSING
+# PDF UPLOAD AND PROCESSING
 # ==================================================
 
 uploaded_file = st.file_uploader(
@@ -103,7 +103,7 @@ if uploaded_file is not None:
 
 
 # ==================================================
-# 9. QUESTION AND ANSWER SECTION
+# QUESTION AND ANSWER SECTION
 # ==================================================
 
 if "vector_index" in st.session_state:
